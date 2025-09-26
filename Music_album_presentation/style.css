@@ -6,6 +6,13 @@ body {
     color: rgb(0, 0, 0);
     font-family: 'Open Sans', sans-serif;
     margin: 0;
+    padding: 1rem; 
+    box-sizing: border-box;
+}
+
+body > * {
+    margin: 1rem auto;
+    display: block;
 }
 
 h1 {
@@ -49,13 +56,13 @@ h1 {
 
 .list {
     background-color: rgba(149, 25, 173, 0.6);
-    border: 2px solid rgba(149, 25, 173, 0.02);
+    border: 2px solid rgba(149, 25, 173, 0.4);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
     border-radius: 1rem;
-    padding: 2rem;
-    margin: 5% 0;
-    flex: 1 1 45%;  
-    min-width: 280px;
+    padding: 1.5rem 1.5rem 1.5rem 2rem;
+    width: fit-content;
+    min-width: unset;
+    margin: 18% 0;
 }
 
 .list a {
@@ -203,33 +210,92 @@ h2 a:hover {
 }
 
 @media (max-width: 576px) {
+    body {
+        padding: 1rem;
+    }
+
+    body > * {
+        width: 95% !important;
+        margin: 1.5rem auto !important;
+        padding: 1rem !important;
+        box-sizing: border-box;
+    }
+
     .container {
-        flex-direction: column;
-        align-items: center;
-        width: 95%;
+        flex-direction: column !important;
+        display: flex !important;
+        align-items: center !important;
+        gap: 1.5rem !important;
+        width: 100% !important;
+        margin: 2rem auto !important;
     }
 
-    .photo,
+    .photo {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        margin-bottom: 1rem !important;
+    }
+
+    .list {
+    list-style-position: inside;
+    padding-left: 1rem; 
+    background-color: rgba(149, 25, 173, 0.6);
+    border-radius: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    text-align: left;
+    font-size: 1rem;
+    line-height: 1.4;
+    margin: 1rem auto;
+    width: fit-content;
+    max-width: 95%;
+    }
+
+    .list li {
+        margin: 0.3rem 0;
+    }
+
+    .list a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+    }
+
     #juice-wrld {
-        width: 90vw;
-        max-width: none;
-        min-width: auto;
-        flex: none;
-    }
-
-    .main-information,
-    #last-one,
-    #last-two,
-    .fam-track {
-        width: 90%;
-        max-width: none;
+        width: 100% !important;
+        max-width: none !important;
+        min-width: auto !important;
+        margin-top: 2rem !important;
     }
 
     h2 a {
-        font-size: 2rem;
+        font-size: 1.8rem !important;
+        display: inline-block;
+        line-height: 1.2;
+        padding: 0.5rem 1rem;
+    }
+
+    #album {
+        font-size: 1.5rem !important;
+        padding: 1.5rem !important;
+    }
+
+    #album:hover {
+        font-size: 1.7rem !important;
     }
 
     #per {
-        font-size: 1.5rem;
+        font-size: 1.5rem !important;
+    }
+
+    .fam-track,
+    #last-two,
+    #last-one {
+    margin: 1.5rem auto !important;
+    padding: 1.5rem 1rem !important;
+    width: 90% !important;
+    max-width: 95% !important;
+    box-sizing: border-box;
+    text-align: center;
     }
 }
